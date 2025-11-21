@@ -14,3 +14,4 @@ packaging==25.0
 propcache==0.4.1
 setuptools==80.9.0
 yarl==1.22.0
+environs==9.5.0
